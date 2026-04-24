@@ -2,10 +2,12 @@
 
 A browser-based, node-based AI creative canvas. Inspired by Flora.ai's paradigm; built as a static site you can run locally or deploy anywhere.
 
+> ⚠️ **Experimental & educational.** mora is a curiosity project — built to explore what a "local, BYOK, node-based creative canvas" looks like when you design every layer yourself. It's usable and thoroughly tested, but not a commercial product. Expect rough edges, evolving APIs, and no SLAs. **Use at your own risk, BYO keys, DYOR.** Not affiliated with or endorsed by Flora.ai, Anthropic, OpenAI, Google, Fal.ai, or Replicate.
+
 - **Browser-only.** No backend, no signup, no login.
 - **Bring your own keys (BYOK).** OpenAI, Anthropic, Google Gemini, Fal.ai, Replicate (via tiny proxy). Keys are encrypted on-device with a passphrase only you know.
 - **Local persistence.** Projects, assets, and keys live in your browser's IndexedDB.
-- **Production-ready.** Strict TypeScript, comprehensive tests, deployable to Vercel / Netlify / Cloudflare Pages out of the box.
+- **Educationally polished.** Strict TypeScript, comprehensive tests, deployable to Vercel / Netlify / Cloudflare Pages — the code is meant to be read.
 
 ## Status
 
@@ -80,4 +82,6 @@ Evergreen browsers only — Chrome / Edge 100+, Firefox 110+, Safari 16+. mora u
 
 ## License
 
-TBD.
+MIT — see [LICENSE](LICENSE). Do whatever you want with it.
+
+mora is released as experimental, educational software, built out of curiosity. The author provides no warranty and accepts no liability for anything you do with it. Your API keys, your AI calls, your costs, your responsibility.

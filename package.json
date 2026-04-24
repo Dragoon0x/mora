@@ -1,9 +1,25 @@
 {
   "name": "mora",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.5.0",
   "type": "module",
-  "description": "Browser-based, node-based AI creative canvas. BYOK, no backend, no auth.",
+  "description": "Browser-based, node-based AI creative canvas. BYOK, no backend, no auth. Experimental and educational.",
+  "license": "MIT",
+  "author": "Dragoon0x",
+  "homepage": "https://mora-ruby.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dragoon0x/mora.git"
+  },
+  "keywords": [
+    "ai",
+    "canvas",
+    "node-editor",
+    "byok",
+    "browser-only",
+    "experimental",
+    "educational"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc -p tsconfig.app.json --noEmit && vite build",

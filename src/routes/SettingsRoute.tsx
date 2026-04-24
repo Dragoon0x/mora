@@ -212,9 +212,17 @@ export function SettingsRoute(): ReactNode {
           >
             <div className="mora-card p-4 space-y-2 text-sm">
               <Row label="Version" value="0.5.0 (M5)" />
+              <Row label="License" value="MIT" />
+              <Row label="Status" value="Experimental · educational · built out of curiosity" />
               <Row label="Storage" value="IndexedDB" />
               <Row label="Encryption" value="AES-GCM-256, PBKDF2 600k, SHA-256" />
               <Row label="Sync" value="None — your work stays local" />
+              <Row label="Source" value="github.com/Dragoon0x/mora" />
+            </div>
+            <div className="mt-3 text-[11px] text-mora-fg-muted leading-relaxed px-1">
+              mora is a curiosity project, released as-is with no warranty. Use at your own risk —
+              API keys, AI calls, and costs are your responsibility. Not affiliated with
+              Flora.ai, Anthropic, OpenAI, Google, Fal.ai, or Replicate.
             </div>
           </Section>
         </main>
