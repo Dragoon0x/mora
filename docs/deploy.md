@@ -70,6 +70,29 @@ Then push `dist/` to the `gh-pages` branch.
 
 Web Crypto (`crypto.subtle`) is only available on HTTPS or `localhost`. Any production host you use must serve over HTTPS. The listed hosts all do by default.
 
+## Auto-deploy on every push (optional)
+
+If you want every push to `main` to deploy to production and every PR to get a preview URL, drop the ready-made workflow into place:
+
+```bash
+mkdir -p .github/workflows
+cp docs/github-actions-deploy.yml .github/workflows/deploy.yml
+```
+
+Then add three repo secrets:
+
+```bash
+# One-time: generate at https://vercel.com/account/tokens
+gh secret set VERCEL_TOKEN
+# Already set if you used the CLI to deploy — otherwise pull from .vercel/project.json
+gh secret set VERCEL_ORG_ID
+gh secret set VERCEL_PROJECT_ID
+```
+
+Commit, push, and your next push to `main` auto-deploys. The workflow first gates on `typecheck + lint + test + build` — a red gate blocks the deploy.
+
+> Note: writing to `.github/workflows/*` from the GitHub CLI requires the `workflow` OAuth scope. Run `gh auth refresh -s workflow -h github.com` once if your CLI token was issued without it.
+
 ## Deploying the Replicate proxy
 
 Needed only if you use Replicate. See [replicate-proxy-worker.md](./replicate-proxy-worker.md).
